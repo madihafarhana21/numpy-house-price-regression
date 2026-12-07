@@ -64,8 +64,14 @@ def append_column(X, col):
     return np.column_stack([X, col])
     pass
 
-# Step 6 - one_hot_encode (not yet solved)
-# TODO: implement
+# Step 6 - one_hot_encode
+def one_hot_encode(labels):
+    # TODO: Convert a 1-D array of categorical labels into a dense binary one-hot matrix.
+    labels = np.asarray(labels)
+    unique_labels = np.unique(labels)
+
+    return (labels[:, None] == unique_labels[None, :]).astype(float)
+    pass
 
 # Step 7 - fit_standardizer (not yet solved)
 # TODO: implement
